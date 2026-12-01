@@ -20,3 +20,7 @@
 - name: XGC
   url: https://xgc.pppl.gov
   description: Gyrokinetic particle-in-cell code for tokamak edge plasma.
+
+- name: DDStore
+  url: https://github.com/ORNL/DDStore
+  description: Distributed data store for scalable graph neural network training.
