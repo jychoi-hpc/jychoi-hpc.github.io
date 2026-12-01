@@ -1,0 +1,11 @@
+# Papers shown on the home page, in this order. Each line is a BibTeX key
+# from the resume's .bib files (see the `key` fields in papers.yml).
+
+- wang2026global        # Gordon Bell Prize for Climate Modelling, SC26
+- choi2026scalable      # Best Paper Finalist, HiPC 2026
+- wang2025orbit         # ORBIT-2, Best Paper Award, SC25
+- lupo2026exascale      # Exascale graph foundation models (HydraGNN)
+- churchill2026ai       # AI-accelerated gyrokinetic predictions for stellarators
+- lupo2025scalable      # HydraGNN case study
+- choi2022scalable      # Scalable GCNN training, Journal of Cheminformatics
+- godoy2020adios        # ADIOS 2

@@ -1,0 +1,41 @@
+# Awards and honors, newest first. `detail` and `url` are optional.
+
+- year: 2026
+  title: "ACM Gordon Bell Prize for Climate Modelling, SC26"
+  detail: "“Global Attention with Linear Complexity for Exascale Generative Data Assimilation in Earth System Prediction” (team award)"
+  url: https://www.linkedin.com/posts/association-for-computing-machinery_congratulations-to-the-13-member-international-activity-7529574503077695488-0Zus
+
+- year: 2026
+  title: "Best Paper Finalist, HiPC 2026"
+  detail: "“Scalable Distributed Training of Fourier Neural Operators for Battery Energy Storage System Health Prediction”"
+  url: https://hipc.org/accepted-papers/
+
+- year: 2025
+  title: "Best Paper Award, SC25"
+  detail: "“ORBIT-2: Scaling Exascale Vision Foundation Models for Weather and Climate Downscaling” (team award)"
+
+- year: 2025
+  title: "ACM Gordon Bell Prize for Climate Modelling Finalist, SC25"
+  detail: "“ORBIT-2: Scaling Exascale Vision Foundation Models for Weather and Climate Downscaling” (team award)"
+
+- year: 2024
+  title: "HPCwire Top Supercomputing Achievement Award, SC24"
+  detail: "ORBIT: Oak Ridge Base Foundation Model for Earth System Predictability (team award)"
+
+- year: 2015
+  title: "Tutorial Instructor, SC15"
+  detail: "“Data Management, Analysis & Visualization Tools for Data-Intensive Science,” Austin, Texas"
+
+- year: 2015
+  title: "Tutorial Instructor, ISC15"
+  detail: "“Data Management, Analysis & Visualization Tools for Data-Intensive Science,” Frankfurt, Germany"
+
+- year: 2013
+  title: "R&D 100 Award"
+  detail: "Adaptable I/O System (ADIOS) for Big Data (team award)"
+  url: http://www.rdmag.com/award-winners/2013/08/clearing-big-data-hurdles
+
+- year: 2007
+  title: "Nature News"
+  detail: "Virtual Lab development featured in Nature 449, 963 (2007)"
+  url: http://www.nature.com/news/2007/071024/full/449963a.html

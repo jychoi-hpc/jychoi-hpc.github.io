@@ -1,0 +1,15 @@
+# One entry per news item, shown in the order listed here.
+# `text` accepts Markdown, so [links](https://example.org) work.
+# Only the month and year of `date` are displayed.
+
+- date: 2026-11-01
+  text: "[ACM Gordon Bell Prize for Climate Modelling](https://www.linkedin.com/posts/association-for-computing-machinery_congratulations-to-the-13-member-international-activity-7529574503077695488-0Zus) at SC26 (team award)."
+
+- date: 2026-12-01
+  text: "[Best Paper Finalist](https://hipc.org/accepted-papers/) at HiPC 2026 for our Fourier neural operator training paper."
+
+- date: 2025-11-01
+  text: "Best Paper Award at SC25 for ORBIT-2, also a Gordon Bell Prize for Climate Modelling finalist."
+
+- date: 2024-11-01
+  text: "HPCwire Top Supercomputing Achievement Award at SC24 for ORBIT."

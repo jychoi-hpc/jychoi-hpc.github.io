@@ -1,0 +1,26 @@
+# Positions, newest first. `location` and `details` (a list of lines) are optional.
+
+- when: "Oct 2012 – present"
+  role: "HPC Data Research Scientist"
+  org: "Oak Ridge National Laboratory"
+  location: "Oak Ridge, Tennessee"
+
+- when: "Feb 2012 – Sep 2012"
+  role: "Research Leader"
+  org: "University of Tennessee, Knoxville"
+  location: "Knoxville, Tennessee"
+
+- when: "May 2007 – Aug 2007"
+  role: "Research Intern"
+  org: "Technical Computing, Microsoft"
+  location: "Redmond, Washington"
+
+- when: "Sep 2005 – Jan 2006"
+  role: "Research Intern"
+  org: "Swiss Federal Institute of Technology Lausanne (EPFL)"
+  location: "Lausanne, Switzerland"
+
+- when: "1998 – 2001"
+  role: "Software Engineer"
+  org: "Samsung SDS"
+  location: "Seoul, Korea"

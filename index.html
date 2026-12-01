@@ -1,94 +1,138 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jong Choi</title>
-  <meta name="description" content="Jong Choi — Oak Ridge National Laboratory">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #fbfbf9;
-      --fg: #1c1d1f;
-      --muted: #63666b;
-      --rule: #dfe0dc;
-      --accent: #0b6b4f;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #131416;
-        --fg: #e9e9e6;
-        --muted: #9a9da3;
-        --rule: #2b2d31;
-        --accent: #5fcfa6;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font: 17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    }
-    main {
-      max-width: 40rem;
-      margin: 0 auto;
-      padding: clamp(3rem, 12vh, 7rem) 1.5rem 4rem;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(2rem, 6vw, 2.75rem);
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-    }
-    .affiliation {
-      margin: 0.5rem 0 0;
-      color: var(--muted);
-    }
-    h2 {
-      margin: 3rem 0 0.75rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid var(--rule);
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    p { margin: 1.5rem 0 0; }
-    ul { list-style: none; margin: 0; padding: 0; }
-    li { padding: 0.35rem 0; }
-    li span { color: var(--muted); }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-    }
-    a:hover, a:focus-visible { border-bottom-color: currentColor; }
-    code {
-      font: 0.92em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>Jong Youl (Jong) Choi</h1>
-    <p class="affiliation">Oak Ridge National Laboratory</p>
+---
+layout: default
+---
+<header class="intro">
+  {% if site.author.photo != "" %}
+    <img class="photo" src="{{ site.author.photo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="112" height="112">
+  {% endif %}
+  <div>
+    <h1>{{ site.author.name }}</h1>
+    <p class="affiliation">
+      {% if site.author.role != "" %}{{ site.author.role }}, {% endif %}{{ site.author.affiliation }}
+    </p>
+  </div>
+</header>
 
-    <!-- TODO: a sentence or two about what you work on -->
+{% if site.author.summary != "" %}
+  <p class="summary">{{ site.author.summary }}</p>
+{% endif %}
 
+{% if site.data.links.size > 0 %}
+  <ul class="links">
+    {% for link in site.data.links %}
+      <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}
+
+{% assign news = site.data.news %}
+{% if news.size > 0 %}
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      {% for item in news limit: site.news_limit %}
+        <li>
+          <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %Y" }}</time>
+          <div>{{ item.text | markdownify }}</div>
+        </li>
+      {% endfor %}
+    </ul>
+    {% if news.size > site.news_limit %}
+      <p class="more"><a href="{{ '/news/' | relative_url }}">All news →</a></p>
+    {% endif %}
+  </section>
+{% endif %}
+
+{% if site.data.papers.size > 0 %}
+  <section id="papers">
+    <h2>Selected papers</h2>
+    <ul class="papers">
+      {% for key in site.data.selected_papers %}
+        {% assign paper = site.data.papers | where: "key", key | first %}
+        {% if paper %}{% include paper.html paper=paper %}{% endif %}
+      {% endfor %}
+    </ul>
+    <p class="more"><a href="{{ '/papers/' | relative_url }}">All {{ site.data.papers.size }} papers →</a></p>
+  </section>
+{% endif %}
+
+{% if site.data.projects.size > 0 %}
+  <section id="projects">
     <h2>Projects</h2>
-    <ul>
-      <li><a href="https://github.com/jychoi-hpc/meshwork"><code>meshwork</code></a></li>
-      <li><a href="https://github.com/jychoi-hpc/xync"><code>xync</code></a></li>
-      <li><a href="https://github.com/jychoi-hpc/sqmanager"><code>sqmanager</code></a></li>
-      <li><a href="https://github.com/jychoi-hpc?tab=repositories">All repositories →</a></li>
+    <ul class="cards">
+      {% for project in site.data.projects %}
+        <li>
+          {% if project.url %}<a class="card-title" href="{{ project.url }}">{{ project.name }}</a>{% else %}<span class="card-title">{{ project.name }}</span>{% endif %}
+          {% if project.description %}<p>{{ project.description }}</p>{% endif %}
+          {% if project.role %}<p class="role">{{ project.role }}</p>{% endif %}
+        </li>
+      {% endfor %}
     </ul>
+    <p class="more"><a href="https://github.com/jychoi-hpc?tab=repositories">All repositories →</a></p>
+  </section>
+{% endif %}
 
-    <h2>Elsewhere</h2>
-    <ul>
-      <li><a href="https://github.com/jychoi-hpc">GitHub</a> <span>— @jychoi-hpc</span></li>
+{% if site.data.awards.size > 0 %}
+  <section id="awards">
+    <h2>Awards</h2>
+    <ol class="timeline">
+      {% for award in site.data.awards %}
+        <li>
+          <div class="when">{{ award.year }}</div>
+          <div>
+            <div class="what">{% if award.url %}<a href="{{ award.url }}">{{ award.title }}</a>{% else %}{{ award.title }}{% endif %}</div>
+            {% if award.detail %}<div class="where">{{ award.detail }}</div>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endif %}
+
+{% if site.data.experience.size > 0 %}
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      {% for job in site.data.experience %}
+        <li>
+          <div class="when">{{ job.when }}</div>
+          <div>
+            <div class="what">{{ job.role }}</div>
+            <div class="where">{{ job.org }}{% if job.location %} · {{ job.location }}{% endif %}</div>
+            {% if job.details %}
+              <ul class="details">
+                {% for detail in job.details %}<li>{{ detail }}</li>{% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endif %}
+
+{% if site.data.education.size > 0 %}
+  <section id="education">
+    <h2>Education</h2>
+    <ol class="timeline">
+      {% for item in site.data.education %}
+        <li>
+          <div class="when">{{ item.when }}</div>
+          <div>
+            <div class="what">{{ item.degree }}</div>
+            <div class="where">{{ item.school }}{% if item.location %} · {{ item.location }}{% endif %}{% if item.note %} · {{ item.note }}{% endif %}</div>
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </section>
+{% endif %}
+
+{% if site.data.service.size > 0 %}
+  <section id="service">
+    <h2>Service</h2>
+    <ul class="details">
+      {% for item in site.data.service %}<li>{{ item }}</li>{% endfor %}
     </ul>
-  </main>
-</body>
-</html>
+  </section>
+{% endif %}

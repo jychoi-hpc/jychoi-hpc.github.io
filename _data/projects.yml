@@ -1,0 +1,22 @@
+# Project cards, in this order. `url`, `description` and `role` are optional:
+#   description: one line on what the project does
+#   role: e.g. "Lead developer"
+
+- name: HydraGNN
+  url: https://github.com/ORNL/HydraGNN
+  description: Distributed multi-headed graph neural networks in PyTorch.
+
+- name: StellFoundry
+  url: https://stellfoundry.pppl.gov
+  description: AI-accelerated stellarator design optimization.
+
+- name: ORBIT
+  url: https://github.com/XiaoWang-Github/ORBIT-2
+  description: Foundation model for Earth system predictability.
+
+- name: HBPS
+  description: High-fidelity boundary plasma simulation.
+
+- name: XGC
+  url: https://xgc.pppl.gov
+  description: Gyrokinetic particle-in-cell code for tokamak edge plasma.

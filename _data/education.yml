@@ -1,0 +1,17 @@
+# Degrees, newest first. `location` and `note` are optional.
+
+- when: "2004 – 2012"
+  degree: "Ph.D. in Computer Science"
+  school: "Indiana University Bloomington"
+  location: "Bloomington, Indiana"
+  note: "Advisor: Geoffrey Fox"
+
+- when: "2002 – 2004"
+  degree: "M.S. in Computer Science"
+  school: "New York University"
+  location: "New York, New York"
+
+- when: "1992 – 1998"
+  degree: "B.S."
+  school: "Hanyang University"
+  location: "Seoul, Korea"

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} — {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <nav class="topbar" aria-label="Sections">
+    <div class="topbar-inner">
+      <a class="home" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <ul>
+        {% if site.data.news.size > 0 %}<li><a href="{{ '/' | relative_url }}#news">News</a></li>{% endif %}
+        {% if site.data.papers.size > 0 %}<li><a href="{{ '/' | relative_url }}#papers">Papers</a></li>{% endif %}
+        {% if site.data.projects.size > 0 %}<li><a href="{{ '/' | relative_url }}#projects">Projects</a></li>{% endif %}
+        {% if site.data.awards.size > 0 %}<li><a href="{{ '/' | relative_url }}#awards">Awards</a></li>{% endif %}
+        {% if site.data.experience.size > 0 %}<li><a href="{{ '/' | relative_url }}#experience">Experience</a></li>{% endif %}
+        {% if site.data.education.size > 0 %}<li><a href="{{ '/' | relative_url }}#education">Education</a></li>{% endif %}
+        {% if site.data.service.size > 0 %}<li><a href="{{ '/' | relative_url }}#service">Service</a></li>{% endif %}
+      </ul>
+    </div>
+  </nav>
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>

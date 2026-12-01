@@ -1,0 +1,17 @@
+<li class="paper">
+  <div class="paper-title">{{ include.paper.title }}</div>
+  {% if include.paper.authors %}
+    {% if site.author.paper_name != "" %}
+      {% capture me %}<strong>{{ site.author.paper_name }}</strong>{% endcapture %}
+      <div class="paper-authors">{{ include.paper.authors | replace: site.author.paper_name, me }}</div>
+    {% else %}
+      <div class="paper-authors">{{ include.paper.authors }}</div>
+    {% endif %}
+  {% endif %}
+  <div class="paper-meta">
+    <span>{{ include.paper.venue }}{% if include.paper.venue and include.paper.year %}, {% endif %}{{ include.paper.year }}</span>
+    {% for link in include.paper.links %}
+      <a href="{{ link[1] }}">{{ link[0] }}</a>
+    {% endfor %}
+  </div>
+</li>

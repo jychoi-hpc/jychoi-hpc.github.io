@@ -1,0 +1,16 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<h1>News</h1>
+
+{% assign news = site.data.news %}
+<ul class="news">
+  {% for item in news %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %Y" }}</time>
+      <div>{{ item.text | markdownify }}</div>
+    </li>
+  {% endfor %}
+</ul>

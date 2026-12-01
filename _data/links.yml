@@ -1,0 +1,17 @@
+# Links shown under the summary, in this order.
+
+- name: Email
+  url: mailto:choij@ornl.gov
+- name: Google Scholar
+  url: https://scholar.google.com/citations?user=PEGK_0wAAAAJ
+- name: ORNL profile
+  url: https://www.ornl.gov/staff-profile/jong-youl-choi
+- name: GitHub
+  url: https://github.com/jychoi-hpc
+
+# - name: ORCID
+#   url: https://orcid.org/...
+# - name: LinkedIn
+#   url: https://www.linkedin.com/in/...
+# - name: CV (PDF)
+#   url: /assets/cv.pdf

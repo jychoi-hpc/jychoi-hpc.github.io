@@ -1,0 +1,18 @@
+---
+layout: default
+title: Papers
+permalink: /papers/
+---
+<h1>Papers</h1>
+
+{% assign groups = site.data.papers | group_by: "year" | sort: "name" | reverse %}
+{% for group in groups %}
+  <section>
+    <h2>{{ group.name }}</h2>
+    <ul class="papers">
+      {% for paper in group.items %}
+        {% include paper.html paper=paper %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

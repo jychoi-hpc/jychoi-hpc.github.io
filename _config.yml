@@ -1,0 +1,20 @@
+# Site settings. Content lives in _data/*.yml; edit those to update the page.
+
+title: "Jong Choi"
+description: "Jong Choi — Oak Ridge National Laboratory"
+
+author:
+  name: "Jong Youl (Jong) Choi"
+  role: "HPC Data Research Scientist"
+  affiliation: "Oak Ridge National Laboratory"
+  photo: "/assets/img/photo.jpg"   # leave empty for no photo
+  summary: ""                 # one or two sentences about what you work on
+  paper_name: "Jong Youl Choi"  # your name as it appears in author lists; it is shown in bold
+
+news_limit: 5                 # number of news items on the home page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - tools
