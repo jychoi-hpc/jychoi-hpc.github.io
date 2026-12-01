@@ -4,6 +4,8 @@
   url: mailto:choij@ornl.gov
 - name: Google Scholar
   url: https://scholar.google.com/citations?user=PEGK_0wAAAAJ
+- name: ORCID
+  url: https://orcid.org/0000-0002-6459-6152
 - name: ORNL profile
   url: https://www.ornl.gov/staff-profile/jong-youl-choi
 - name: GitHub
@@ -11,7 +13,5 @@
 - name: LinkedIn
   url: https://www.linkedin.com/in/jong-youl-choi-98aba123/
 
-# - name: ORCID
-#   url: https://orcid.org/...
 # - name: CV (PDF)
 #   url: /assets/cv.pdf
